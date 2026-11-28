@@ -1,0 +1,48 @@
+{
+  "n_runs": 800,
+  "ranking": [
+    {
+      "n": 800,
+      "name": "v4_eff_b",
+      "median_pnl_pct": 0.07027149999944138,
+      "mean_pnl_pct": 0.011162508749956328,
+      "p10_pnl_pct": -0.7804423000000692,
+      "p90_pnl_pct": 0.9658742999993565,
+      "median_bets": 210.0,
+      "median_skips": 11790.0,
+      "median_wagered": 0.0380486950000002,
+      "median_efficiency": 0.02099129668741251,
+      "mean_winrate": 19.839056799427862,
+      "median_dd_pct": 0.7686979998454408,
+      "p90_dd_pct": 2.0354650850035605,
+      "mean_writeoffs": 0.0,
+      "ruin_rate": 0.0,
+      "profit_rate": 0.54625,
+      "gain_stop_rate": 0.0,
+      "median_log_growth": 0.0007024682104589617,
+      "score": 8.421702637882397
+    },
+    {
+      "n": 800,
+      "name": "v3_baseline_24_7",
+      "median_pnl_pct": -6.416437499994393,
+      "mean_pnl_pct": -4.5866937050015455,
+      "p10_pnl_pct": -23.12889879997803,
+      "p90_pnl_pct": 17.046246499997324,
+      "median_bets": 12000.0,
+      "median_skips": 0.0,
+      "median_wagered": 4.2208453150001315,
+      "median_efficiency": -0.015482400132763523,
+      "mean_winrate": 16.31891666666667,
+      "median_dd_pct": 12.186597980150427,
+      "p90_dd_pct": 12.364513654680827,
+      "mean_writeoffs": 1.58625,
+      "ruin_rate": 0.0,
+      "profit_rate": 0.35125,
+      "gain_stop_rate": 0.0,
+      "median_log_growth": -0.06631548160537512,
+      "score": -53.989463038303995
+    }
+  ],
+  "winner": "v4_eff_b"
+}
